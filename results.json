@@ -311,6 +311,14 @@
       "tested_at": "2026-11-29T05:55:17.661177"
     },
     {
+      "config": "vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJmaWxlbWJhZC01MTMiLCJzY3kiOiJhdXRvIiwic25pIjoiY29tbXVuaXR5LmZhc3RseS5zdGVhbXN0YXRpYy5jb20iLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=",
+      "protocol": "vmess",
+      "host": "67.220.95.3",
+      "port": 18000,
+      "latency": 15,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@200.102.179.179:8388#filembad-42",
       "protocol": "ss",
       "host": "200.102.179.179",
@@ -683,6 +691,14 @@
       "port": 18000,
       "latency": 29,
       "tested_at": "2026-11-19T21:53:40.587438"
+    },
+    {
+      "config": "vmess://eyJhZGQiOiI2Ny4yMjAuOTUuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImNwIjoiIiwiY3MiOiIiLCJkaWFsTW9kZSI6IiIsImVzciI6IiIsImZwIjoiIiwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6ImZpbGVtYmFkLTUxNCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR1dCI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
+      "protocol": "vmess",
+      "host": "67.220.95.49",
+      "port": 1270,
+      "latency": 29,
+      "tested_at": "2026-12-12T02:47:09.112581"
     },
     {
       "config": "vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.114:443?path=/ws/Default&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=net-2d40b1-748d51-production.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=net-2d40b1-748d51-production.up.railway.app#EPODONIOS",
@@ -5425,6 +5441,14 @@
       "tested_at": "2026-12-01T04:05:18.850326"
     },
     {
+      "config": "vless://c3647117-baf4-4072-a872-fc762fc24ec9@188.114.98.5:443?path=%2F9ea36182644d0f1f%3Fed%3D2560&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev#filembad-380",
+      "protocol": "vless",
+      "host": "188.114.98.5",
+      "port": 443,
+      "latency": 65,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "vless://a70d8502-3306-5ed8-bf09-26675b773c9e@core-d79e53-5f2007-production.up.railway.app:443?path=/ws/Jehdhsus&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=core-d79e53-5f2007-production.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=core-d79e53-5f2007-production.up.railway.app#EPODONIOS",
       "protocol": "vless",
       "host": "core-d79e53-5f2007-production.up.railway.app",
@@ -6681,6 +6705,14 @@
       "port": 23576,
       "latency": 73,
       "tested_at": "2026-12-09T01:06:45.770690"
+    },
+    {
+      "config": "vmess://eyJhZGQiOiIxNjkuMTk3LjE0MS4xNTkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xpbmt2d3MiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJmaWxlbWJhZC01MjYiLCJzY3kiOiJhdXRvIiwic25pIjoiYXZnb2JlYXQub3JnIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=",
+      "protocol": "vmess",
+      "host": "169.197.141.159",
+      "port": 443,
+      "latency": 73,
+      "tested_at": "2026-12-12T02:47:09.112581"
     },
     {
       "config": "vless://f55a75a7-5aa6-4df7-814a-99da0edb5c86@188.114.97.6:8080?security=none&type=ws&path=/pyip&host=autumn-cloud-ab5e.229-601.workers.dev&packetEncoding=xudp#filembad-455",
@@ -14457,6 +14489,14 @@
       "tested_at": "2026-11-30T13:30:34.357611"
     },
     {
+      "config": "vmess://eyJhZGQiOiIxNjIuMjUxLjYyLjQ0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6ImZpbGVtYmFkLTUyNSIsInNjeSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+      "protocol": "vmess",
+      "host": "162.251.62.44",
+      "port": 1270,
+      "latency": 126,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "ss://YWVzLTEyOC1nY206YjE1NjIzZDY1ZDhjMjA5NjUwYmY2ZDZkZTY1ODA2OTc@74.201.177.28:19959#filembad-23",
       "protocol": "ss",
       "host": "74.201.177.28",
@@ -18575,6 +18615,14 @@
       "tested_at": "2026-12-04T18:35:53.876031"
     },
     {
+      "config": "ss://aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=@198.244.202.215:19999#canfingV2rayNG-85",
+      "protocol": "ss",
+      "host": "198.244.202.215",
+      "port": 19999,
+      "latency": 159,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0MWVpVGJObmw3cnBlMWls@20.123.11.204:443?#filembad-8",
       "protocol": "ss",
       "host": "20.123.11.204",
@@ -20569,6 +20617,14 @@
       "tested_at": "2026-11-24T05:43:21.338440"
     },
     {
+      "config": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@45.144.112.55:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#canfingV2rayNG-435",
+      "protocol": "vless",
+      "host": "45.144.112.55",
+      "port": 443,
+      "latency": 177,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@158.173.20.208:443#🇳🇱",
       "protocol": "ss",
       "host": "158.173.20.208",
@@ -21553,6 +21609,14 @@
       "tested_at": "2026-12-06T07:27:01.579309"
     },
     {
+      "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.130.74.52:443#filembad-18",
+      "protocol": "ss",
+      "host": "18.130.74.52",
+      "port": 443,
+      "latency": 183,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpIMGd0T1prcnFyYWxkcmhN@20.123.11.204:443#🇮🇪",
       "protocol": "ss",
       "host": "20.123.11.204",
@@ -22295,6 +22359,14 @@
       "port": 8080,
       "latency": 188,
       "tested_at": "2026-12-09T12:45:38.836745"
+    },
+    {
+      "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.245.1.129:443#filembad-11",
+      "protocol": "ss",
+      "host": "34.245.1.129",
+      "port": 443,
+      "latency": 188,
+      "tested_at": "2026-12-12T02:47:09.112581"
     },
     {
       "config": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.184:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=yahoo.com&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&type=tcp&headerType=none#qoli_379",
@@ -23493,6 +23565,14 @@
       "tested_at": "2026-12-05T01:25:37.422987"
     },
     {
+      "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.8.116.72:443#filembad-21",
+      "protocol": "ss",
+      "host": "3.8.116.72",
+      "port": 443,
+      "latency": 197,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6bkV0amdITFhINEZCTGlj@74.234.59.81:443#ProxyMtpVPN-3",
       "protocol": "ss",
       "host": "74.234.59.81",
@@ -24053,6 +24133,14 @@
       "tested_at": "2026-12-06T22:56:29.398237"
     },
     {
+      "config": "vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?#filembad-279",
+      "protocol": "vless",
+      "host": "159.195.207.238",
+      "port": 49313,
+      "latency": 201,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "trojan://mitivpn@167.82.76.27:443?path=%2F---%40npv_vpn11---%40npv_vpn11%2F---%40npv_vpn11---%40npv_vpn11%2F---%40npv_vpn11---%40npv_vpn11%2FNLSus---%40npv_vpn11---%40npv_vpn11%2F---%40npv_vpn11---%40npv_vpn11%2F---%40npv_vpn11---%40npv_vpn11&security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn---deb--s---mitivpn-3.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#ProxyMtpVPN-58",
       "protocol": "trojan",
       "host": "167.82.76.27",
@@ -24315,6 +24403,14 @@
       "port": 443,
       "latency": 203,
       "tested_at": "2026-12-06T00:09:28.898936"
+    },
+    {
+      "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.249.66.115:443#🇮🇪",
+      "protocol": "ss",
+      "host": "34.249.66.115",
+      "port": 443,
+      "latency": 203,
+      "tested_at": "2026-12-12T02:47:09.112581"
     },
     {
       "config": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.152.170:22223?encryption=none&security=none&type=tcp#🇫🇷",
@@ -24827,6 +24923,22 @@
       "port": 443,
       "latency": 206,
       "tested_at": "2026-12-09T12:45:38.836745"
+    },
+    {
+      "config": "ss://aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=@185.164.175.81:19999#canfingV2rayNG-84",
+      "protocol": "ss",
+      "host": "185.164.175.81",
+      "port": 19999,
+      "latency": 206,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
+      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@208.69.78.133:443#filembad-39",
+      "protocol": "ss",
+      "host": "208.69.78.133",
+      "port": 443,
+      "latency": 206,
+      "tested_at": "2026-12-12T02:47:09.112581"
     },
     {
       "config": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.231.13:22222?encryption=none&security=none&type=tcp#filembad-378",
@@ -32261,6 +32373,14 @@
       "tested_at": "2026-12-08T03:44:46.782738"
     },
     {
+      "config": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn#filembad-185",
+      "protocol": "vless",
+      "host": "51.158.206.26",
+      "port": 23576,
+      "latency": 255,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.149:8080#canfingV2rayNG-28",
       "protocol": "ss",
       "host": "82.38.31.149",
@@ -35255,6 +35375,14 @@
       "tested_at": "2026-12-09T01:06:45.770690"
     },
     {
+      "config": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=firefox&type=tcp&sni=fuck.rkn&sid=01&insecure=0&flow=xtls-rprx-vision#filembad-184",
+      "protocol": "vless",
+      "host": "51.158.206.26",
+      "port": 23576,
+      "latency": 270,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.15:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=yahoo.com&fp=chrome&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&type=tcp&headerType=none&host=yahoo.com#qoli_370",
       "protocol": "vless",
       "host": "169.40.42.15",
@@ -35765,6 +35893,14 @@
       "port": 1270,
       "latency": 272,
       "tested_at": "2026-12-09T12:45:38.836745"
+    },
+    {
+      "config": "vless://50414e45-4c5f-5a45-5553-02f655f579ee@172.67.177.146:8443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579ee&host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&packetEncoding=xudp&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&fp=unsafe#filembad-201",
+      "protocol": "vless",
+      "host": "172.67.177.146",
+      "port": 8443,
+      "latency": 272,
+      "tested_at": "2026-12-12T02:47:09.112581"
     },
     {
       "config": "vless://4bdeee92-97e8-414d-bef6-ec1d5e2ab73b@164.37.100.195:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=s0ypPx0AL3k2KOk74tbm-aE-i7eIR_MYVzfLHZeLaUk&security=reality&sid=2e124af254a65e7c&sni=tomaz1337shellbuy.vvzzkontaktezzvv.garden&type=tcp#filembad-151",
@@ -38333,6 +38469,14 @@
       "port": 443,
       "latency": 282,
       "tested_at": "2026-12-09T01:06:45.770690"
+    },
+    {
+      "config": "vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&host=%40MigMigVPNSHOP&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#🇺🇸",
+      "protocol": "vless",
+      "host": "185.121.179.122",
+      "port": 443,
+      "latency": 282,
+      "tested_at": "2026-12-12T02:47:09.112581"
     },
     {
       "config": "vless://b812a4e0-c90a-4864-8ffb-2af71d69d4f4@172.93.122.4:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=nl2.reddotcorp.org&fp=safari&pbk=VDZdbh_RzDDZsHpYF58yUuuvXh93XnmkvpSqb50qG2U&sid=1be482b8e08aa0ef&type=tcp&headerType=none#filembad-302",
@@ -42825,6 +42969,14 @@
       "tested_at": "2026-12-07T03:56:30.455746"
     },
     {
+      "config": "vless://d10ea503-b527-4b00-8636-bdf5d44845af@2.31.216.133:2083?security=reality&encryption=none&pbk=7hRu7YMiWOLpuGFZlfvkxHzjYWlykKdlWeW6R3fo8RY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=e17a4b39c5853660#🇩🇪",
+      "protocol": "vless",
+      "host": "2.31.216.133",
+      "port": 2083,
+      "latency": 303,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "vless://e8b1500b-e9e8-5492-8312-f4eadf7d0767@57.129.96.67:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=nasnet-571299667-direct.mbghalibaf.com#🇩🇪",
       "protocol": "vless",
       "host": "57.129.96.67",
@@ -45537,6 +45689,14 @@
       "tested_at": "2026-12-06T22:56:29.398237"
     },
     {
+      "config": "vless://d10ea503-b527-4b00-8636-bdf5d44845af@2.31.216.133:8080?security=tls&encryption=none&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=direct.tkteam-shop.com#🇩🇪",
+      "protocol": "vless",
+      "host": "2.31.216.133",
+      "port": 8080,
+      "latency": 316,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "vless://9ef61079-6f7d-4911-9608-943da85d8e6f@178.83.46.216:2053?security=&encryption=none&headerType=none&type=tcp#filembad-280",
       "protocol": "vless",
       "host": "178.83.46.216",
@@ -47955,6 +48115,14 @@
       "tested_at": "2026-12-07T14:25:33.592994"
     },
     {
+      "config": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#🇯🇵",
+      "protocol": "ss",
+      "host": "8.216.9.42",
+      "port": 5555,
+      "latency": 328,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5cUdjTmlaajR1Q2k3REdTanhsZzVR@45.158.199.33:4?#filembad-4",
       "protocol": "ss",
       "host": "45.158.199.33",
@@ -48697,6 +48865,30 @@
       "port": 23576,
       "latency": 333,
       "tested_at": "2026-12-04T10:00:40.349843"
+    },
+    {
+      "config": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiZmlsZW1iYWQtNTIwIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+      "protocol": "vmess",
+      "host": "154.47.19.225",
+      "port": 1270,
+      "latency": 333,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
+      "config": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvP1RFTEVHUkFNLS1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi0tVEVMRUdSQU0iLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiZmlsZW1iYWQtNTIxIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9",
+      "protocol": "vmess",
+      "host": "154.47.19.225",
+      "port": 1270,
+      "latency": 333,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
+      "config": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.94:5555#filembad-54",
+      "protocol": "ss",
+      "host": "8.216.14.94",
+      "port": 5555,
+      "latency": 333,
+      "tested_at": "2026-12-12T02:47:09.112581"
     },
     {
       "config": "vless://c4edb87e-8544-4fa4-bd1c-b0cda9a34b46@104.19.32.166:443?encryption=none&security=tls&sni=a.cwvps.eu.org&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%2C%221%22%5D%2C%22delays%22%3A%5B%220%22%5D%2C%22maxSplit%22%3A%220%22%7D%7D%2C%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%221-1%22%2C%22lengths%22%3A%5B%22114%22%2C%221%22%5D%2C%22delays%22%3A%5B%221%22%5D%2C%22maxSplit%22%3A%2211%22%7D%7D%5D%7D&type=ws&host=a.cwvps.eu.org&path=%2Fws#q_022",
@@ -49515,6 +49707,14 @@
       "tested_at": "2026-12-11T09:33:48.170786"
     },
     {
+      "config": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJmaWxlbWJhZC01MjMiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9",
+      "protocol": "vmess",
+      "host": "154.47.19.225",
+      "port": 1270,
+      "latency": 337,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "vless://1d9cbbf4-bb99-4b09-8750-1cc22d510018@178.105.120.168:80?path=%2F&security=none&encryption=none&type=ws#🇩🇪",
       "protocol": "vless",
       "host": "178.105.120.168",
@@ -49793,6 +49993,14 @@
       "port": 23576,
       "latency": 339,
       "tested_at": "2026-11-30T03:05:48.484268"
+    },
+    {
+      "config": "vmess://eyJhZGQiOiI2Mi45My4xNjYuMTg0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiZmlsZW1iYWQtNTEwIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9",
+      "protocol": "vmess",
+      "host": "62.93.166.184",
+      "port": 1270,
+      "latency": 339,
+      "tested_at": "2026-12-12T02:47:09.112581"
     },
     {
       "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyWWRFNGxGT2lkNWE@51.195.126.38:8388#🇩🇪",
@@ -51385,6 +51593,14 @@
       "port": 443,
       "latency": 348,
       "tested_at": "2026-12-02T17:43:25.803103"
+    },
+    {
+      "config": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.155:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#filembad-225",
+      "protocol": "vless",
+      "host": "62.93.166.155",
+      "port": 52014,
+      "latency": 348,
+      "tested_at": "2026-12-12T02:47:09.112581"
     },
     {
       "config": "vless://1ee3c7ee-c8dd-44a5-bd22-ac5d3f34eaa9@199.232.78.159:443?path=%2FTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER&security=tls&encryption=none&insecure=0&host=pan1.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=ssl.fastly.com#🏳️",
@@ -59109,6 +59325,14 @@
       "tested_at": "2026-12-02T17:43:25.803103"
     },
     {
+      "config": "vmess://eyJhZGQiOiI1Ny4xMjkuMTMyLjIyMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJhMjVjYmYxMS0yOTA4LTRhMWItYTNhOC05YTU3MTc3N2RjYTMiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MvP2VkI1RlbGVncmFtLS0tUExBTkJfTkVULS0tUExBTkJfTkVULS0tUExBTkJfTkVULS0tUExBTkJfTkVUIiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiJmaWxlbWJhZC01MDgiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=",
+      "protocol": "vmess",
+      "host": "57.129.132.223",
+      "port": 80,
+      "latency": 397,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.93:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#canfingV2rayNG-149",
       "protocol": "vless",
       "host": "51.158.206.93",
@@ -62155,6 +62379,14 @@
       "port": 443,
       "latency": 417,
       "tested_at": "2026-12-06T22:56:29.398237"
+    },
+    {
+      "config": "vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?path=%2Fcdn%2Fv3%2Flive%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=st3b6e5.rumedia-cdn.com#filembad-499",
+      "protocol": "vless",
+      "host": "191.217.215.228",
+      "port": 2096,
+      "latency": 417,
+      "tested_at": "2026-12-12T02:47:09.112581"
     },
     {
       "config": "vless://81dc0b61-f9fe-4ad6-8b4e-b8c067b73712@152.228.139.33:35108?encryption=none&security=reality&sni=www.nvidia.com&pbk=X_lOw5Zz4SJBa1cRHV4dAq5msYE-ClY5-WNcBmBWRxg&sid=52add08b86a5ccea&type=grpc&authority=&serviceName=grpc-common3&mode=gun#qoli_052",
@@ -67349,6 +67581,14 @@
       "port": 443,
       "latency": 449,
       "tested_at": "2026-12-10T03:41:55.496609"
+    },
+    {
+      "config": "vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=138-124-86-230-sslip-io&allowInsecure=0&sni=138-124-86-230.sslip.io#filembad-361",
+      "protocol": "vless",
+      "host": "138.124.86.230",
+      "port": 48115,
+      "latency": 449,
+      "tested_at": "2026-12-12T02:47:09.112581"
     },
     {
       "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTczMWVjMy1mOGUxLTQzZjYtOTJjZi0zOTc4ZDE0NzA1YzQ@36.224.141.124:50099?#filembad-2",
@@ -79343,6 +79583,14 @@
       "tested_at": "2026-11-10T18:04:40.037482"
     },
     {
+      "config": "vless://dac0e736-5c69-4b7c-8b1d-27cbbc3bd948@45.95.232.233:8446?encryption=none&fp=firefox&pbk=XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA&security=reality&serviceName=grpc-tunnel&sid=555ac69b22424282&sni=1c.hlclub.tech&type=grpc#filembad-443",
+      "protocol": "vless",
+      "host": "45.95.232.233",
+      "port": 8446,
+      "latency": 567,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "vless://d7c94b82-657a-4bb7-9b24-2ae566669835@romania.cdn-europe.org:10443?security=reality&encryption=none&pbk=oTSZ8s1btblYQ-19eX0u8wQePodvAld45JfSEwnfHR0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=romania.cdn-europe.org&sid=624ef62512cfcbef#filembad-388",
       "protocol": "vless",
       "host": "romania.cdn-europe.org",
@@ -84191,6 +84439,14 @@
       "port": 19999,
       "latency": 658,
       "tested_at": "2026-10-25T13:59:29.735314"
+    },
+    {
+      "config": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#filembad-137",
+      "protocol": "vless",
+      "host": "77.83.247.149",
+      "port": 443,
+      "latency": 658,
+      "tested_at": "2026-12-12T02:47:09.112581"
     },
     {
       "config": "vless://dac0bd30-008f-42c9-b377-bfc0dcfa6f0b@212.46.33.90:443?security=reality&encryption=none&pbk=z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=slowkd.sadiepinki.com&sid=9c2378562188c3cb#🇳🇱",
@@ -110963,6 +111219,14 @@
       "tested_at": "2026-11-01T22:50:54.308633"
     },
     {
+      "config": "vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiIOKanO+4j/Cdl53wnZe88J2XtvCdl7sg4p6gW1RlbGVncmFtOnRpazduZXRfdnBuXSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=",
+      "protocol": "vmess",
+      "host": "38.110.1.246",
+      "port": 18000,
+      "latency": 2784,
+      "tested_at": "2026-12-12T02:47:09.112581"
+    },
+    {
       "config": "vless://3661f782-96ab-43f1-ba97-847195fc2ecb@dns4.m3hrzd.ir:8030?security=reality&encryption=none&pbk=yNCiWHU2y1M-cWl5jJLfSDwwYM_9gdP5sqBLANxxdAs&host=Aparat.com&headerType=none&fp=edge&type=tcp&sni=race.egistration.ir&sid=38dda82955d5791e#🇳🇱",
       "protocol": "vless",
       "host": "dns4.m3hrzd.ir",
@@ -111585,6 +111849,14 @@
       "port": 8443,
       "latency": 2970,
       "tested_at": "2026-10-20T12:25:56.358856"
+    },
+    {
+      "config": "vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiZmlsZW1iYWQtNTQyIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
+      "protocol": "vmess",
+      "host": "38.110.1.246",
+      "port": 18000,
+      "latency": 2979,
+      "tested_at": "2026-12-12T02:47:09.112581"
     },
     {
       "config": "vless://318c935d-c195-41d3-99ad-9bbcfdab3386@de2.srv.vbuste.ru:443?security=reality&encryption=none&pbk=0-or5ogGhYbBgsVSrSC2Fhxyp2BN97Y9pqIdg61Qd08&headerType=none&fp=randomized&type=tcp&flow=xtls-rprx-vision&sni=de2.srv.vbuste.ru&sid=4be4110078ebed4a#ProxyMtpVPN-156",
@@ -113001,6 +113273,14 @@
       "port": 443,
       "latency": 3306,
       "tested_at": "2026-09-29T14:06:20.305893"
+    },
+    {
+      "config": "vless://aa6585db-b3fc-471b-9bff-3edbf7d24151@136.148.213.56:443?security=reality&encryption=none&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=e9cc2et.se-p1.hopnode.icu&sid=a712c20c9ae9fc24#filembad-351",
+      "protocol": "vless",
+      "host": "136.148.213.56",
+      "port": 443,
+      "latency": 3306,
+      "tested_at": "2026-12-12T02:47:09.112581"
     },
     {
       "config": "vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZWNoIjoiIiwiZnAiOiIiLCJob3N0IjoiLz9UZWxlZ3JhbS0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVCIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHF2IjoiIiwicHMiOiJmaWxlbWJhZC0zODQiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9",
@@ -114641,6 +114921,14 @@
       "port": 443,
       "latency": 3716,
       "tested_at": "2026-11-14T08:17:36.688277"
+    },
+    {
+      "config": "vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiY3AiOiIiLCJjcyI6IiIsImRpYWxNb2RlIjoiIiwiZXNyIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJmaWxlbWJhZC01MTEiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHV0IjoiIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=",
+      "protocol": "vmess",
+      "host": "67.220.95.3",
+      "port": 18000,
+      "latency": 3717,
+      "tested_at": "2026-12-12T02:47:09.112581"
     },
     {
       "config": "vless://XpnTeam-50@199.232.78.160:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=Appxdn.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#🏳️",
@@ -122420,10 +122708,10 @@
     }
   ],
   "stats": {
-    "last_scan": "2026-12-11T09:33:48.170786",
-    "total_tested": 104700,
-    "total_active": 15284,
-    "new_this_run": 44,
+    "last_scan": "2026-12-12T02:47:09.112581",
+    "total_tested": 105000,
+    "total_active": 15320,
+    "new_this_run": 36,
     "tested_this_run": 300
   }
 }
